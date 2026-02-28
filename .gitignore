@@ -1,0 +1,19 @@
+# virtual environment
+venv/
+.env/
+
+# python
+__pycache__/
+*.pyc
+
+# dataset
+data/
+
+# model weights
+*.pth
+
+# notebook checkpoint
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
